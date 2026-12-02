@@ -1,0 +1,8 @@
+{
+  "name": "ASAS (Aplikasi Simpel Asesmen Sekolah) SMPN 10 PAGUYAMAN",
+  "description": "Aplikasi ujian sekolah digital untuk siswa SD dan SMP dengan mode layar terkunci, penyimpanan otomatis, penilaian otomatis, serta dashboard guru dan administrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
